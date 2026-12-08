@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a1606"/>
+      <stop offset="0.5" stop-color="#14123a"/>
+      <stop offset="1" stop-color="#03061a"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- four gates on a loop: Meh, But, Aha, Pám Pám -->
+  <g fill="none" stroke-width="40" stroke-linecap="round">
+    <path d="M256 96 A160 160 0 0 1 416 256" stroke="#ff4d4d"/>
+    <path d="M416 256 A160 160 0 0 1 256 416" stroke="#ffd23f"/>
+    <path d="M256 416 A160 160 0 0 1 96 256" stroke="#7fb0ff"/>
+    <path d="M96 256 A160 160 0 0 1 256 96" stroke="#4ade80"/>
+  </g>
+  <g fill="#0b1236">
+    <circle cx="256" cy="96" r="10"/><circle cx="416" cy="256" r="10"/><circle cx="256" cy="416" r="10"/><circle cx="96" cy="256" r="10"/>
+  </g>
+  <!-- the → marker -->
+  <g fill="none" stroke="#f5c542" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M178 256 H326"/>
+    <path d="M276 204 L330 256 L276 308"/>
+  </g>
+</svg>
